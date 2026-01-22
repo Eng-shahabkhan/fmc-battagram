@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan Medical Complex | Battagram</title>
+    <!-- CMS Identity Script -->
+    <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Subtle Background Watermark -->
+    <div class="watermark">FMC</div>
+
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-hospital-alt"></i> FMC <span>Battagram</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <a href="tel:+923000000000" class="call-btn"><i class="fas fa-phone"></i> CALL NOW</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Faizan Medical Complex <br>& Maternity Home</h1>
+            <p>Providing 24/7 Quality Healthcare and Specialized Maternity Services in Battagram.</p>
+            <div class="hero-btns">
+                <a href="#services" class="btn-main">Our Services</a>
+                <a href="#contact" class="btn-sub">Location</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Departments</h2>
+            <div class="services-grid">
+                <div class="s-card"><i class="fas fa-baby"></i><h3>Maternity</h3><p>Safe delivery and expert gynae care.</p></div>
+                <div class="s-card"><i class="fas fa-user-md"></i><h3>OPD/IPD</h3><p>Patient consultation and indoor wards.</p></div>
+                <div class="s-card"><i class="fas fa-microscope"></i><h3>Laboratory</h3><p>Accurate diagnostic testing 24/7.</p></div>
+                <div class="s-card"><i class="fas fa-flask"></i><h3>Pharmacy</h3><p>In-house quality medicines.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>Faizan Medical Complex</h3>
+                <p>Main Road, Battagram, KP, Pakistan</p>
+                <p>HCC Registered Facility</p>
+                <p><strong>Phone:</strong> +92 3XX XXXXXXX</p>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook"></i> Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+      if (window.netlifyIdentity) {
+        window.netlifyIdentity.on("init", user => {
+          if (!user) {
+            window.netlifyIdentity.on("login", () => {
+              document.location.href = "/admin/";
+            });
+          }
+        });
+      }
+    </script>
+</body>
+</html>
